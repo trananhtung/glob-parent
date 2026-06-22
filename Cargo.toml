@@ -1,0 +1,25 @@
+[package]
+name = "glob-parent"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Extract the non-magic parent path from a glob: foo/bar/*.js -> foo/bar. A faithful port of the glob-parent npm package. Zero dependencies, no_std."
+documentation = "https://docs.rs/glob-parent"
+repository = "https://github.com/trananhtung/glob-parent"
+homepage = "https://github.com/trananhtung/glob-parent"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["glob", "parent", "watch", "directory", "path"]
+categories = ["filesystem", "parser-implementations", "no-std"]
+authors = ["trananhtung"]
+exclude = ["/.github", "/.gitignore"]
+
+[dependencies]
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
